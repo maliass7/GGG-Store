@@ -1,0 +1,21 @@
+/*
+ * Main CSS Entry Point
+ * All styles are modularized into separate files for better maintainability.
+ */
+
+/* Core Styles */
+@import url('./variables.css');
+@import url('./base.css');
+@import url('./layout.css');
+@import url('./components.css');
+
+/* Tab Specific Styles */
+@import url('./tabs/dashboard.css');
+@import url('./tabs/analytics.css');
+@import url('./tabs/orders.css');
+@import url('./tabs/warehouse.css');
+@import url('./tabs/products.css');
+@import url('./tabs/clients.css');
+@import url('./tabs/employees.css');
+@import url('./tabs/support.css');
+@import url('./tabs/settings.css');

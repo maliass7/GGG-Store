@@ -1,0 +1,39 @@
+:root {
+    --bg-main: #f8fafc;
+    --bg-sidebar: #ffffff;
+    --bg-card: #ffffff;
+    --bg-modal: #ffffff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --sidebar-item-hover: #f1f5f9;
+    --accent-color: #6366f1;
+    --accent-hover: #4f46e5;
+    --input-bg: #ffffff;
+    --header-bg: #f8fafc;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.dark-theme {
+    color-scheme: dark; /* Принудительная установка темной схемы для системных элементов */
+    --bg-main: #020617;
+    --bg-sidebar: #0f172a;
+    --bg-card: #1e293b;
+    --bg-modal: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #cbd5e1;
+    --border-color: #334155;
+    --sidebar-item-hover: #334155;
+    --accent-color: #818cf8;
+    --accent-hover: #4f46e5;
+    --input-bg: #0f172a;
+    --header-bg: #020617;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    --unselected-bg: #020617;
+    --unselected-text: #94a3b8;
+    accent-color: var(--accent-color);
+}

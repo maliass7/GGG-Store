@@ -1,0 +1,86 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 6px;
+    border: 1px solid var(--bg-main);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+/* Utilities */
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+.mb-16 { margin-bottom: 16px; }
+.w-100 { width: 100%; }
+
+/* Hide Number Arrows */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.dark-theme input::placeholder, 
+.dark-theme textarea::placeholder {
+    color: #64748b;
+}
+
+.alert-error {
+    color: #ef4444;
+    padding: 20px;
+    text-align: center;
+    background: rgba(239, 68, 68, 0.1);
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Глобальное переключение цветовой схемы элементов форм */
+select, option, input, textarea {
+    color-scheme: light;
+}
+
+.dark-theme select, 
+.dark-theme option, 
+.dark-theme input, 
+.dark-theme textarea {
+    color-scheme: dark;
+}
+
+.dark-theme select option {
+    background-color: #1e293b; /* Forced dark background for options popover */
+    color: #f8fafc;
+}
+
+select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}

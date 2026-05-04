@@ -1,0 +1,98 @@
+/* Warehouse Tab Styles */
+.warehouse-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.low-stock-alert {
+    background-color: var(--input-bg);
+    border: 1px solid #f59e0b;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.low-stock-alert-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d97706;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.low-stock-list {
+    max-height: 180px;
+    overflow-y: auto;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.low-stock-item {
+    background: var(--bg-main); 
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    border: 1px solid var(--border-color);
+}
+.low-stock-title { font-size: 14px; color: var(--text-primary); font-weight: 500;}
+.low-stock-badge { background: #d97706; color: #ffffff; font-size: 12px; padding: 2px 8px; border-radius: 4px; font-weight: 700; white-space: nowrap; }
+
+/* Inventory Table */
+.inventory-table-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow-x: auto;
+}
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inventory-table th, 
+.inventory-table td {
+    padding: 16px 20px !important;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.inventory-table th {
+    background: var(--bg-main);
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.inventory-table th:nth-child(1),
+.inventory-table td:nth-child(1),
+.inventory-table th:nth-child(2),
+.inventory-table td:nth-child(2) {
+    white-space: normal !important;
+    word-break: break-word;
+    min-width: 160px;
+    max-width: 350px;
+    vertical-align: top;
+}
+
+.inventory-table td {
+    font-size: 14px;
+    color: var(--text-primary);
+    vertical-align: middle;
+}
+
+.inventory-table td:not(:nth-child(1)):not(:nth-child(2)) {
+    white-space: nowrap;
+}
+.inventory-table tr:last-child td {
+    border-bottom: none;
+}
